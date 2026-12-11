@@ -1,0 +1,677 @@
+[
+ {
+  "slug": "chalupa-podjestedka-rozstani",
+  "cat": "chalupa",
+  "alt": "Chalupa Podještědka v Rozstání pod Ještědem – pohled z ulice",
+  "w": 1600,
+  "h": 1068,
+  "sw": 640,
+  "sh": 427
+ },
+ {
+  "slug": "chalupa-pred-domem",
+  "cat": "chalupa",
+  "alt": "Roubená chalupa Podještědka – posezení před domem",
+  "w": 1280,
+  "h": 960,
+  "sw": 640,
+  "sh": 480
+ },
+ {
+  "slug": "chalupa-roubenka-zahradka",
+  "cat": "chalupa",
+  "alt": "Zahrádka s posezením před roubenou chalupou",
+  "w": 1600,
+  "h": 1067,
+  "sw": 640,
+  "sh": 427
+ },
+ {
+  "slug": "chalupa-stodola-z-ulice",
+  "cat": "chalupa",
+  "alt": "Stodola a vjezd k chalupě Podještědka",
+  "w": 1600,
+  "h": 1097,
+  "sw": 640,
+  "sh": 439
+ },
+ {
+  "slug": "chalupa-stit",
+  "cat": "chalupa",
+  "alt": "Štít chalupy s lomenicí",
+  "w": 1600,
+  "h": 1066,
+  "sw": 640,
+  "sh": 426
+ },
+ {
+  "slug": "chalupa-stit-zahrada",
+  "cat": "chalupa",
+  "alt": "Chalupa Podještědka ze zahrady",
+  "w": 1600,
+  "h": 2401,
+  "sw": 640,
+  "sh": 960
+ },
+ {
+  "slug": "chalupa-dvorek",
+  "cat": "chalupa",
+  "alt": "Dvorek s trávníkem u chalupy",
+  "w": 1600,
+  "h": 1115,
+  "sw": 640,
+  "sh": 446
+ },
+ {
+  "slug": "chalupa-zahradka-posezeni",
+  "cat": "chalupa",
+  "alt": "Chalupa a přilehlá zahrádka",
+  "w": 1600,
+  "h": 1067,
+  "sw": 640,
+  "sh": 427
+ },
+ {
+  "slug": "chalupa-vchod-kvetiny",
+  "cat": "chalupa",
+  "alt": "Vchod do chalupy s květinami",
+  "w": 1600,
+  "h": 2400,
+  "sw": 640,
+  "sh": 960
+ },
+ {
+  "slug": "chalupa-vchod",
+  "cat": "chalupa",
+  "alt": "Vchod chalupy Podještědka",
+  "w": 1280,
+  "h": 960,
+  "sw": 640,
+  "sh": 480
+ },
+ {
+  "slug": "chalupa-ze-dvora",
+  "cat": "chalupa",
+  "alt": "Chalupa a stodola ze dvora",
+  "w": 1600,
+  "h": 1067,
+  "sw": 640,
+  "sh": 427
+ },
+ {
+  "slug": "chalupa-stodola-vrata",
+  "cat": "chalupa",
+  "alt": "Vrata stodoly a zásoba dřeva",
+  "w": 1600,
+  "h": 1091,
+  "sw": 640,
+  "sh": 436
+ },
+ {
+  "slug": "chalupa-brana",
+  "cat": "chalupa",
+  "alt": "Chalupa v Podještědí – brána a stodola",
+  "w": 1280,
+  "h": 960,
+  "sw": 640,
+  "sh": 480
+ },
+ {
+  "slug": "chalupa-rozstani-ulice",
+  "cat": "chalupa",
+  "alt": "Chalupa Rozstání z příjezdové cesty",
+  "w": 1205,
+  "h": 904,
+  "sw": 640,
+  "sh": 480
+ },
+ {
+  "slug": "vitame-vas",
+  "cat": "chalupa",
+  "alt": "Vítáme vás na chalupě Podještědka",
+  "w": 1600,
+  "h": 1068,
+  "sw": 640,
+  "sh": 427
+ },
+ {
+  "slug": "zahradka-kvetiny",
+  "cat": "zahrada",
+  "alt": "Květiny na zahrádce u chalupy",
+  "w": 1600,
+  "h": 1068,
+  "sw": 640,
+  "sh": 427
+ },
+ {
+  "slug": "zahradka-terasa",
+  "cat": "zahrada",
+  "alt": "Terasa s posezením před chalupou",
+  "w": 1600,
+  "h": 1066,
+  "sw": 640,
+  "sh": 426
+ },
+ {
+  "slug": "zahrada-ovocne-stromy",
+  "cat": "zahrada",
+  "alt": "Velká zahrada s ovocnými stromy naproti chalupě",
+  "w": 1600,
+  "h": 1068,
+  "sw": 640,
+  "sh": 427
+ },
+ {
+  "slug": "zahrada-sklenik",
+  "cat": "zahrada",
+  "alt": "Zahrada se skleníkem",
+  "w": 1600,
+  "h": 2400,
+  "sw": 640,
+  "sh": 960
+ },
+ {
+  "slug": "zahrada-lavicka",
+  "cat": "zahrada",
+  "alt": "Lavička pod ovocnými stromy na zahradě",
+  "w": 1600,
+  "h": 1068,
+  "sw": 640,
+  "sh": 427
+ },
+ {
+  "slug": "zahrada-skalka",
+  "cat": "zahrada",
+  "alt": "Skalka s bylinkami na zahradě",
+  "w": 1600,
+  "h": 2396,
+  "sw": 640,
+  "sh": 958
+ },
+ {
+  "slug": "chalupa-v-zime",
+  "cat": "zima",
+  "alt": "Chalupa Podještědka v zimě",
+  "w": 1600,
+  "h": 1200,
+  "sw": 640,
+  "sh": 480
+ },
+ {
+  "slug": "chalupa-v-zime-dvur",
+  "cat": "zima",
+  "alt": "Zasněžený dvůr chalupy",
+  "w": 1600,
+  "h": 1200,
+  "sw": 640,
+  "sh": 480
+ },
+ {
+  "slug": "chalupa-v-zime-panorama",
+  "cat": "zima",
+  "alt": "Zimní pohled na chalupu v Rozstání",
+  "w": 1600,
+  "h": 552,
+  "sw": 640,
+  "sh": 221
+ },
+ {
+  "slug": "spolecenska-mistnost",
+  "cat": "spolecne",
+  "alt": "Společenská místnost s velkým stolem pro 15 osob",
+  "w": 1600,
+  "h": 1066,
+  "sw": 640,
+  "sh": 426
+ },
+ {
+  "slug": "jidelni-stul",
+  "cat": "spolecne",
+  "alt": "Jídelní stůl ve společenské místnosti",
+  "w": 1600,
+  "h": 2396,
+  "sw": 640,
+  "sh": 958
+ },
+ {
+  "slug": "hlavni-kuchyn",
+  "cat": "spolecne",
+  "alt": "Hlavní kuchyně chalupy",
+  "w": 1600,
+  "h": 1066,
+  "sw": 640,
+  "sh": 426
+ },
+ {
+  "slug": "pec-kachlova-kamna",
+  "cat": "spolecne",
+  "alt": "Pec a kachlová kamna s krbem",
+  "w": 1600,
+  "h": 1067,
+  "sw": 640,
+  "sh": 427
+ },
+ {
+  "slug": "okno-venkovsky-styl",
+  "cat": "spolecne",
+  "alt": "Okno ve venkovském stylu",
+  "w": 1600,
+  "h": 2396,
+  "sw": 640,
+  "sh": 958
+ },
+ {
+  "slug": "chodba-prizemi",
+  "cat": "spolecne",
+  "alt": "Chodba v přízemí chalupy",
+  "w": 1600,
+  "h": 2428,
+  "sw": 640,
+  "sh": 971
+ },
+ {
+  "slug": "schodiste",
+  "cat": "spolecne",
+  "alt": "Dřevěné schodiště do patra",
+  "w": 1600,
+  "h": 2401,
+  "sw": 640,
+  "sh": 960
+ },
+ {
+  "slug": "schodiste-patro",
+  "cat": "spolecne",
+  "alt": "Chodba a schodiště v prvním patře",
+  "w": 1600,
+  "h": 1066,
+  "sw": 640,
+  "sh": 426
+ },
+ {
+  "slug": "schodiste-shora",
+  "cat": "spolecne",
+  "alt": "Schodiště při pohledu shora",
+  "w": 1600,
+  "h": 2396,
+  "sw": 640,
+  "sh": 958
+ },
+ {
+  "slug": "sauna-drevena-vana",
+  "cat": "wellness",
+  "alt": "Wellness místnost se saunou a dřevěnou vanou",
+  "w": 1600,
+  "h": 1066,
+  "sw": 640,
+  "sh": 426
+ },
+ {
+  "slug": "sauna",
+  "cat": "wellness",
+  "alt": "Finská sauna a dřevěná koupací vana",
+  "w": 1600,
+  "h": 1200,
+  "sw": 640,
+  "sh": 480
+ },
+ {
+  "slug": "stodola-posezeni",
+  "cat": "stodola",
+  "alt": "Myslivecká stodola s grilem, pecí a posezením",
+  "w": 1600,
+  "h": 1066,
+  "sw": 640,
+  "sh": 426
+ },
+ {
+  "slug": "stodola-gril-pec",
+  "cat": "stodola",
+  "alt": "Gril a pec na chléb ve stodole",
+  "w": 1600,
+  "h": 1200,
+  "sw": 640,
+  "sh": 480
+ },
+ {
+  "slug": "stodola-ohen",
+  "cat": "stodola",
+  "alt": "Rozpálený gril a pec ve stodole",
+  "w": 1280,
+  "h": 960,
+  "sw": 640,
+  "sh": 480
+ },
+ {
+  "slug": "stodola-gril-ohen",
+  "cat": "stodola",
+  "alt": "Gril s ohněm a kuchyňský kout ve stodole",
+  "w": 1280,
+  "h": 960,
+  "sw": 640,
+  "sh": 480
+ },
+ {
+  "slug": "stodola-kuchynsky-kout",
+  "cat": "stodola",
+  "alt": "Kuchyňský kout ve stodole",
+  "w": 1600,
+  "h": 1066,
+  "sw": 640,
+  "sh": 426
+ },
+ {
+  "slug": "stodola-stul",
+  "cat": "stodola",
+  "alt": "Posezení ve stodole",
+  "w": 1600,
+  "h": 1200,
+  "sw": 640,
+  "sh": 480
+ },
+ {
+  "slug": "stodola-stoly-fotbalek",
+  "cat": "stodola",
+  "alt": "Stoly ve stodole a stolní fotbálek",
+  "w": 1280,
+  "h": 960,
+  "sw": 640,
+  "sh": 480
+ },
+ {
+  "slug": "stodola-pec-lustr",
+  "cat": "stodola",
+  "alt": "Kamenná pec ve stodole",
+  "w": 1600,
+  "h": 2401,
+  "sw": 640,
+  "sh": 960
+ },
+ {
+  "slug": "stodola-z-galerie",
+  "cat": "stodola",
+  "alt": "Stodola při pohledu z galerie",
+  "w": 1600,
+  "h": 1067,
+  "sw": 640,
+  "sh": 427
+ },
+ {
+  "slug": "stodola-galerie-luzko",
+  "cat": "stodola",
+  "alt": "Galerie stodoly s dvojlůžkem na přespání",
+  "w": 1600,
+  "h": 1066,
+  "sw": 640,
+  "sh": 426
+ },
+ {
+  "slug": "apartman-1",
+  "cat": "apartman-1",
+  "alt": "Apartmán č. 1 v přízemí s kuchyňkou",
+  "w": 1600,
+  "h": 1102,
+  "sw": 640,
+  "sh": 441
+ },
+ {
+  "slug": "apartman-1-luzko",
+  "cat": "apartman-1",
+  "alt": "Apartmán č. 1 – rozložené dvoulůžko z masivu",
+  "w": 1600,
+  "h": 1200,
+  "sw": 640,
+  "sh": 480
+ },
+ {
+  "slug": "apartman-1-luzko-kuchynka",
+  "cat": "apartman-1",
+  "alt": "Apartmán č. 1 – lůžko a kuchyňka",
+  "w": 1600,
+  "h": 1200,
+  "sw": 640,
+  "sh": 480
+ },
+ {
+  "slug": "apartman-1-pokoj",
+  "cat": "apartman-1",
+  "alt": "Apartmán č. 1 – pokoj s jídelním stolem",
+  "w": 1280,
+  "h": 960,
+  "sw": 640,
+  "sh": 480
+ },
+ {
+  "slug": "apartman-1-pohovka",
+  "cat": "apartman-1",
+  "alt": "Apartmán č. 1 – pohovka",
+  "w": 1600,
+  "h": 2401,
+  "sw": 640,
+  "sh": 960
+ },
+ {
+  "slug": "apartman-1-tv",
+  "cat": "apartman-1",
+  "alt": "Apartmán č. 1 – TV a komoda",
+  "w": 1600,
+  "h": 1067,
+  "sw": 640,
+  "sh": 427
+ },
+ {
+  "slug": "apartman-1-koupelna",
+  "cat": "apartman-1",
+  "alt": "Koupelna apartmánu č. 1",
+  "w": 960,
+  "h": 1280,
+  "sw": 640,
+  "sh": 853
+ },
+ {
+  "slug": "apartman-2-loznice",
+  "cat": "apartman-2",
+  "alt": "Apartmán č. 2 – ložnice v podkroví",
+  "w": 1600,
+  "h": 1067,
+  "sw": 640,
+  "sh": 427
+ },
+ {
+  "slug": "apartman-2-pokoj",
+  "cat": "apartman-2",
+  "alt": "Apartmán č. 2 – pokoj se dvěma dvoulůžky",
+  "w": 1600,
+  "h": 1066,
+  "sw": 640,
+  "sh": 426
+ },
+ {
+  "slug": "apartman-2-psaci-stul",
+  "cat": "apartman-2",
+  "alt": "Apartmán č. 2 – psací stůl",
+  "w": 1600,
+  "h": 1067,
+  "sw": 640,
+  "sh": 427
+ },
+ {
+  "slug": "apartman-2-kuchynka",
+  "cat": "apartman-2",
+  "alt": "Kuchyňka apartmánu č. 2 s jídelním stolem",
+  "w": 1600,
+  "h": 1066,
+  "sw": 640,
+  "sh": 426
+ },
+ {
+  "slug": "apartman-2-jidelna",
+  "cat": "apartman-2",
+  "alt": "Apartmán č. 2 – jídelna s dětskou postýlkou",
+  "w": 1600,
+  "h": 1067,
+  "sw": 640,
+  "sh": 427
+ },
+ {
+  "slug": "apartman-2-koupelna",
+  "cat": "apartman-2",
+  "alt": "Koupelna apartmánu č. 2",
+  "w": 1600,
+  "h": 2400,
+  "sw": 640,
+  "sh": 960
+ },
+ {
+  "slug": "apartman-3",
+  "cat": "apartman-3",
+  "alt": "Apartmán č. 3 s manželskou postelí",
+  "w": 1600,
+  "h": 1066,
+  "sw": 640,
+  "sh": 426
+ },
+ {
+  "slug": "apartman-3-schody-podkrovi",
+  "cat": "apartman-3",
+  "alt": "Schody z apartmánu č. 3 do podkroví",
+  "w": 1600,
+  "h": 2400,
+  "sw": 640,
+  "sh": 960
+ },
+ {
+  "slug": "podkrovi-matrace",
+  "cat": "apartman-3",
+  "alt": "Podkroví s matracemi",
+  "w": 1600,
+  "h": 1068,
+  "sw": 640,
+  "sh": 427
+ },
+ {
+  "slug": "apartman-3-koupelna",
+  "cat": "apartman-3",
+  "alt": "Koupelna apartmánu č. 3",
+  "w": 1600,
+  "h": 2401,
+  "sw": 640,
+  "sh": 960
+ },
+ {
+  "slug": "apartman-3-koupelna-umyvadlo",
+  "cat": "apartman-3",
+  "alt": "Umyvadlo v koupelně apartmánu č. 3",
+  "w": 1280,
+  "h": 960,
+  "sw": 640,
+  "sh": 480
+ },
+ {
+  "slug": "apartman-3-koupelna-sprcha",
+  "cat": "apartman-3",
+  "alt": "Sprchový kout v koupelně apartmánu č. 3",
+  "w": 1280,
+  "h": 960,
+  "sw": 640,
+  "sh": 480
+ },
+ {
+  "slug": "apartman-5",
+  "cat": "apartman-5",
+  "alt": "Apartmán č. 5 s manželskou postelí",
+  "w": 1600,
+  "h": 2399,
+  "sw": 640,
+  "sh": 959
+ },
+ {
+  "slug": "apartman-5-komoda",
+  "cat": "apartman-5",
+  "alt": "Apartmán č. 5 – komoda se zrcadlem",
+  "w": 1600,
+  "h": 1066,
+  "sw": 640,
+  "sh": 426
+ },
+ {
+  "slug": "apartman-5-skrin",
+  "cat": "apartman-5",
+  "alt": "Apartmán č. 5 – šatní skříň",
+  "w": 1600,
+  "h": 1066,
+  "sw": 640,
+  "sh": 426
+ },
+ {
+  "slug": "apartman-5-koupelna",
+  "cat": "apartman-5",
+  "alt": "Koupelna apartmánu č. 5",
+  "w": 1600,
+  "h": 2401,
+  "sw": 640,
+  "sh": 960
+ },
+ {
+  "slug": "apartman-5-wc",
+  "cat": "apartman-5",
+  "alt": "WC a umyvadlo apartmánu č. 5",
+  "w": 1280,
+  "h": 960,
+  "sw": 640,
+  "sh": 480
+ },
+ {
+  "slug": "apartman-5-koupelna-detail",
+  "cat": "apartman-5",
+  "alt": "Detail koupelny apartmánu č. 5",
+  "w": 1600,
+  "h": 1067,
+  "sw": 640,
+  "sh": 427
+ },
+ {
+  "slug": "okoli-jested",
+  "cat": "okoli",
+  "alt": "Okolí chalupy s výhledem na Ještěd",
+  "w": 1280,
+  "h": 960,
+  "sw": 640,
+  "sh": 480
+ },
+ {
+  "slug": "golf-jested",
+  "cat": "okoli",
+  "alt": "Golf Ještěd – hřiště 5 minut pěšky od chalupy",
+  "w": 630,
+  "h": 420,
+  "sw": 630,
+  "sh": 420
+ },
+ {
+  "slug": "golf-jested-adventure",
+  "cat": "okoli",
+  "alt": "Adventure golf v areálu Golf Ještěd",
+  "w": 840,
+  "h": 460,
+  "sw": 640,
+  "sh": 350
+ },
+ {
+  "slug": "golf-jested-areal",
+  "cat": "okoli",
+  "alt": "Areál v okolí chalupy",
+  "w": 1280,
+  "h": 720,
+  "sw": 640,
+  "sh": 360
+ },
+ {
+  "slug": "lesopark-horka",
+  "cat": "okoli",
+  "alt": "Lesopark Horka s obrem a lanovým parkem",
+  "w": 1280,
+  "h": 960,
+  "sw": 640,
+  "sh": 480
+ }
+]

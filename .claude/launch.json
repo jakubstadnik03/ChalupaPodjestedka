@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "chalupa-web",
+      "runtimeExecutable": "sh",
+      "runtimeArgs": ["-c", "PORT=3000 npm run dev"],
+      "port": 3000
+    }
+  ]
+}
